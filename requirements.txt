@@ -1,0 +1,3 @@
+# 一次安装两部分依赖
+-r 01-course-report/requirements.txt
+-r 02-quantum-dot-hom-reproduction/requirements.txt
