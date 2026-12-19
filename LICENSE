@@ -23,7 +23,7 @@ SOFTWARE.
 ---
 
 说明：
-- 02-quantum-dot-hom-reproduction/data/raw/*.xlsx 来自 Zenodo record 21164931，
+- data/raw/*.xlsx 来自 Zenodo record 21164931，
   采用 CC BY 4.0，版权归论文作者所有。
-- 02-quantum-dot-hom-reproduction/paper/*.pdf 与 01-course-report/slides/*.pdf
-  的版权归原权利人所有，仅用于课程学习与学术复现。
+- paper/*.pdf 的版权归 American Physical Society / 论文作者所有，
+  仅用于课程学习与学术复现。
